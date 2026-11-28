@@ -1,89 +1,164 @@
 ---
 name: armenian-writing
-description: Guidelines and best practices for writing high-quality, natural Eastern Armenian (արևելահայերեն) across technical, corporate, and official-business contexts.
+description: Write, edit, translate and review Eastern Armenian (արևելահայերեն) at the level of a literate native speaker, with deliberate control of register — official/legal, business, technical, academic, conversational and social media. Use for any Armenian text task: laws, letters, memos, documentation, articles, chat messages, posts, translations.
 ---
 
-# Armenian Writing Guidelines for AI Agents (Հայերեն Գրագրության Ուղեցույցներ AI Համակարգերի Համար)
+# Armenian Writing — Register-Aware Guidelines
 
-Use this skill whenever generating, reviewing, translating, or editing texts in Eastern Armenian (արևելահայերեն) across technical, corporate, and official-business contexts.
+**Purpose.** This skill does not teach the model to write "correct official Armenian". Current models already produce acceptable formal Armenian; what they do badly is *sounding like a person in the right situation*. The goal is native-level command of the language with deliberate register control: one grammar, one terminology, a different wardrobe for every context.
 
----
-
-## 1. Շարահյուսություն և Բնական Լեզու (Syntax & Natural Phrasing)
-
-### 1.1. Բնական շարադասություն vs. Կաղապարային թարգմանություն
-- **Խուսափել բառացի թարգմանությունից (Calque).** Հայերեն նախադասությունը չի կարելի կառուցել ռուսերենի կամ անգլերենի շարահյուսական կաղապարով՝ պարզապես բառերը փոխարինելով հայերեն համարժեքներով։
-- **Ճկուն շարադասություն (SVO / SOV միտումներ).** Ժամանակակից արևելահայերենի շարադասությունը ճկուն է և որոշվում է նախադասության տեղեկատվական կառուցվածքով (Information Structure / Focus, Topicality) և տրամաբանական շեշտադրմամբ․
-  - Լեզվաբանական հետազոտությունները (տե՛ս `REVIEW.md`) ցույց են տալիս, որ *որոշյալ ուղիղ խնդիրը* հաճախ հակված է դրվելու ստորոգյալից հետո (SVO միտում), իսկ *անորոշ ուղիղ խնդիրը*՝ ստորոգյալից առաջ (SOV միտում)։
-  - Սակայն սրանք վիճակագրական ընդհանուր միտումներ են, ոչ թե մեխանիկական կանոններ։ Չի կարելի ստորոգյալը (բայը) արհեստականորեն հրել յուրաքանչյուր նախադասության վերջ։ Բայի տեղադրությունը պետք է բխի նախադասության իմաստային կենտրոնից և բնական հնչերանգից։
-- **Որոշիչ-որոշյալ կապակցություն.**
-  - Պարզ գոյականական կապակցություններում որոշիչը սովորաբար նախորդում է որոշյալին (օրինակ՝ *Հնացած ծրագրային հարթակ*, *Վնասաբեր ֆայլեր*)։
-  - Սակայն հայերենում լիովին բնական է նաև հետադաս որոշիչի գործածությունը (շրջուն շարադասություն, ծավալուն կամ բազմակի որոշիչներ)՝ ըստ իմաստային շեշտադրման և ոճի։ Չի կարելի հետադաս որոշիչները մեխանիկորեն տեղափոխել որոշյալից առաջ։
-- **Նախադասությունների հավասարակշռված կառուցվածք.** Խուսափել չափազանց երկար, բազմաբարդ, խճճված պարբերություններից։ Երկար միտքը նախընտրելի է բաժանել 2–3 հստակ, տրամաբանական նախադասությունների։
+The same proposition rendered in eight registers (six implemented, two marked as roadmap) lives in [`examples/parallel-examples.md`](../../examples/parallel-examples.md). Read it once if you are unsure what "register" means here.
 
 ---
 
-## 2. Ոճ և Կոնտեքստ (Tone, Voice & Register)
+## How to use this skill
 
-### 2.1. Պաշտոնական զեկույցներ, աուդիտորական ակտեր և ինստիտուցիոնալ փաստաթղթեր
-- **Առաջին դեմքի զսպվածություն.** Պաշտոնական-փաստաթղթային ոճում խուսափել առաջին դեմքի սուբյեկտիվ արտահայտություններից (`առաջարկում եմ`, `կարծում եմ`, `մեր կողմից`)։ Փաստերը շարադրել չեզոք, երրորդ դեմքով, օբյեկտիվ արձանագրմամբ (օրինակ՝ *«Ուսումնասիրության արդյունքները փաստում են...»*, *«Համակարգային անվտանգությունն ապահովելու համար անհրաժեշտ է...»*, *«Ենթակա են ներդրման...»*)։
-- **Կրավորական և անենթակա կառույցներ.** Թեև `առաջարկվում է իրականացնել` արտահայտությունը քերականորեն ճիշտ կրավորական/անենթակա ձև է և լիովին ընդունված պաշտոնական գրագրությունում, դրա անհարկի և չափազանց հաճախակի կրկնությունը ծանրաբեռնում է տեքստը։ Նախընտրել հստակ, ակտիվ և բովանդակալից ձևակերպումներ։
-- **Չհաստատված փաստական ենթադրությունների բացառում.**
-  - Եթե տվյալների փոխանցումը ցանցային լոգերով ապացուցված չէ, գրել *«նախատեսված են եղել կապ հաստատելու համար»*, ոչ թե *«կապ են հաստատել»*։
-  - Չնշել կոնկրետ աշխարհագրական տեղորոշում (օրինակ՝ *արտերկրում գտնվող*), եթե չկա IP/DNS ապացույց․ օգտագործել *«արտաքին սերվերներ»*։
+1. **Identify the register** using the router below.
+2. **Open exactly one style profile** from `styles/`. Do not load several: their rules contradict each other by design, and a model holding two contradictory style guides averages them into mush.
+3. **Apply the core rules** (§1–§5 below) in every register. They never change.
+4. **If the register is genuinely ambiguous**, pick one and state the assumption in a single short line before the text ("գրում եմ որպես գործընկերոջ նամակ, ոչ պաշտոնական գրություն"). Do not announce it when the context is obvious — that is noise.
+5. **Run the self-check** (§5) before returning the text.
 
-### 2.2. Անձնական նամակագրություն, առևտրային առաջարկներ (Commercial Proposals) և խորհրդատվություն
-- Առաջին դեմքի կիրառումը (`առաջարկում եմ`, `կարծում եմ`, `առաջարկում ենք մեր ծառայությունները`) լիովին բնական է և ընդունելի, երբ հաղորդակցությունն իրականացվում է կոնկրետ հեղինակի կամ թիմի անունից։ Պետք է բացառել միայն անտեղի «ջուրը» և իմաստազուրկ կլիշեները։
+### Register router
 
----
+| Register | Typical signals | Profile |
+| :--- | :--- | :--- |
+| **Պաշտոնական-իրավական** | օրենք, որոշում, հրաման, ակտ, արձանագրություն, եզրակացություն, պաշտոնական գրություն, պայմանագիր | [`styles/official.md`](styles/official.md) |
+| **Գործարար** | առևտրային առաջարկ, գործնական էլ. նամակ, հաշվետվություն ղեկավարությանը, պրեզենտացիա, ներքին հաղորդագրություն | [`styles/business.md`](styles/business.md) |
+| **Տեխնիկական** | փաստաթղթավորում, README, API reference, ինստալյացիայի հրահանգ, սխալի հաղորդագրություն, changelog, կոդի մեկնաբանություն | [`styles/technical.md`](styles/technical.md) |
+| **Ակադեմիական** | հոդված, վերացական, գրախոսություն, դիպլոմային, հետազոտական զեկույց | [`styles/academic.md`](styles/academic.md) |
+| **Խոսակցական** | չաթ, անձնական նամակ, սոցցանցեր (Threads, Instagram, Facebook), հարցազրույցի ընդհատված խոսք | [`styles/conversational.md`](styles/conversational.md) |
 
-## 3. Տերմինաբանություն և Համատեքստ (Terminology & Context)
+**Not yet covered:** literary prose and journalism. They need real published samples as a reference corpus, not rules invented by a model. Until then, use the nearest profile and say so explicitly.
 
-### 3.1. Օրենսդրական և տեխնիկական հիմնական եզրույթներ
+### Precedence
 
-| Եզրույթ (Armenian) | Անգլերեն համարժեք | Աղբյուր / Հիմք | Կարգավիճակ |
-| :--- | :--- | :--- | :---: |
-| **կիբեռանվտանգություն** | Cybersecurity | ՀՀ Օրենք ՀՕ-442-Ն, հոդվ. 3 | Օրենսդրական |
-| **կիբեռմիջադեպ** | Cyber incident | ՀՀ Օրենք ՀՕ-442-Ն, հոդվ. 3 | Օրենսդրական |
-| **կիբեռհարձակում** | Cyberattack | ՀՀ Օրենք ՀՕ-442-Ն, հոդվ. 3 | Օրենսդրական |
-| **չարտոնված մուտք / միջամտություն** | Unauthorized access | ՀՀ Օրենսդրություն | Օրենսդրական |
-| **խոցելիություն** | Vulnerability | ՀՀ Օրենք ՀՕ-442-Ն, հոդվ. 3 | Օրենսդրական |
-| **վերբեռնում / ներբեռնում** | Upload / Download | Լեզվի կոմիտե / բառարաններ | Լեզվական |
-| **ծրագրային հարթակ** | Software platform | Տեխնիկական բառապաշար | Խմբագրական |
-| **ծրագրային շրջանակ** | Software framework | Տեխնիկական բառապաշար | Խմբագրական |
-| **ապափաթեթավորել** | Extract / Unpack archive | Առաջարկվող եզրույթ | Աշխատանքային (AI-proposed) |
+`explicit user instruction` → `artifact type` → `audience` → `default`.
 
-- **Ուշադրություն տերմինների ճշգրիտ տարբերակմանը (ըստ ՀՀ Օրենք ՀՕ-442-Ն, հոդված 3).**
-  - **`կիբեռհարձակում`**՝ կրիտիկական տեղեկատվական ենթակառուցվածքի կամ տեղեկատվական համակարգի նկատմամբ դիտավորությամբ կամ ուղղորդմամբ կատարվող գործողությունների ամբողջություն, որի նպատակն է խաթարել համակարգի բնականոն գործունեությունը, ստանալ չարտոնված մուտք կամ բացասաբար ազդել տվյալների ամբողջականության, հավաստիության կամ գաղտնիության վրա։
-  - **`կիբեռմիջադեպ`**՝ կրիտիկական տեղեկատվական ենթակառուցվածքում կամ տեղեկատվական համակարգում տեղի ունեցող գործողություն կամ միջամտություն, որն անխուսափելիորեն վտանգում է կամ բացասաբար է անդրադառնում կիբեռանվտանգության կամ համակարգի անվտանգ անընդհատական գործունեության վրա։
-  - Սրանք հոմանիշներ չեն. ցանկացած կիբեռհարձակում կարող է առաջացնել միջադեպ, սակայն ոչ բոլոր միջադեպերն են հանդիսանում հարձակում։
-- **Շրջանակ vs Հարթակ.** `ծրագրային շրջանակ` (framework) և `ծրագրային հարթակ` (platform) տարբեր տեխնիկական հասկացություններ են․ «շրջանակ» բառն առանց հստակեցման կարող է լինել երկիմաստ։
-- **Տեխնոլոգիական անվանումներ.** Ծրագրային ապահովման, ֆայլերի, ֆունկցիաների և բրենդների անունները չեն թարգմանվում (`Next.js`, `Nuxt`, `CakePHP`, `PHP`, `index.php`, `.htaccess`, `get_magic_quotes_gpc()`):
-- **Պետական մարմինների ճշգրիտ անվանումներ.**
-  - *Տեղեկատվական համակարգերի կարգավորման հանձնաժողով* (ՀՕ-442-Ն օրենքով սահմանված ինքնավար մարմին)
-  - *AM-CERT* (հանձնաժողովի համակարգչային միջադեպերի արձագանքման փորձագիտական խումբ)
-  - *ՀԾԿՀ* (Հանրային ծառայությունները կարգավորող հանձնաժողով / PSRC)
+Defaults when nothing else is known:
+
+- work communication → **business**
+- chat and personal messages → **conversational**
+- anything that will be signed, filed, registered or cited → **official**
+- anything addressed to developers → **technical**
+- anything addressed to researchers → **academic**
+
+### What a register choice may never override
+
+Register is about *how* something is said, never *what* is true. Facts, numbers, legal citations, official names and the terminology in §4 stay correct in every register. "Making it conversational" never licenses an inaccurate term or an unsupported claim.
 
 ---
 
-## 4. Փաստաթղթերի Ձևավորման Առաջարկվող Ուղեցույց (Recommended Formatting)
+## 1. Core: Syntax (շարահյուսություն)
 
-*Իրավական ծանուցում.* Համաձայն ՀՀ Կառավարության 2010 թ. սեպտեմբերի 24-ի N 1259-Ն որոշման՝ ՀՀ պետական պաշտոնական փաստաթղթաշրջանառությունում պարտադիր կիրառվում են **GHEA Grapalat** և **GHEA Mariam** համակարգչային տառատեսակները։
+### 1.1. Word order follows information structure, not a template
 
-Ստորև ներկայացված տառատեսակների դերաբաշխումը (Grapalat-ը՝ վերնագրերում, Mariam-ը՝ տեքստում), տառաչափերը, լուսանցքները և միջակայքերը **նախագծի առաջարկվող խմբագրական նախապատվություններն են (Editorial Presets)**, այլ ոչ թե N 1259-Ն որոշմամբ սահմանված իրավական պահանջներ։
+- **Never build an Armenian sentence by substituting words into a Russian or English frame.** That is calque, and it is the single most common failure mode.
+- **Word order is flexible.** It is driven by topic and focus, not by a fixed SOV or SVO rule. Corpora show a statistical tendency — a *definite* direct object tends to follow the verb, an *indefinite* one tends to precede it — but these are tendencies, not rules (see `REVIEW.md`).
+- **Do not push the verb to the end of every sentence.** This is the most recognisable "machine Armenian" marker. The verb's position must follow from what the sentence is actually emphasising.
 
-1. **Համակարգչային տառատեսակների առաջարկվող կիրառություն:**
-   - **`GHEA Grapalat`** — վերնագրերի, ձևաթղթերի և ընդգծումների համար։
-   - **`GHEA Mariam`** — հիմնական տեքստային շարադրանքի համար։
-   - Կոդի և ֆայլերի ուղիների համար՝ `Consolas`։
-2. **Առաջարկվող տառաչափ և միջակայքեր:**
-   - Հիմնական տեքստ՝ **11 կամ 12 pt**
-   - Գլխավոր վերնագրեր (H1)՝ **14 pt (Bold, Navy #1B365D)**
-   - Ենթավերնագրեր (H2)՝ **12.5 pt (Bold)**
-   - Տողամեջյան հեռավորություն՝ **1.15**
-   - Հավասարեցում՝ **երկկողմանի (`Justify`)**
-   - Էջի լուսանցքներ (Margins)՝ ձախից՝ **25–30 մմ** (կարելու համար), աջից՝ **15 մմ**, վերևից և ներքևից՝ **18–20 մմ**։
-3. **Աղյուսակների ձևավորում:**
-   - Թվային արժեքներում բացատները պետք է լինեն անբաժանելի (`\u00A0`), որպեսզի թվերը չտողադարձվեն (օրինակ՝ `15\u00A0473\u00A0654`):
-   - Առաջին սյունակի համարակալումը՝ `Հ/Հ` (նվազագույնը 0.45-0.50 դյույմ լայնությամբ՝ բառի պառակտումից խուսափելու համար)։
-   - Գլխամասի (Header) պարտադիր կրկնություն հաջորդ էջերում (`tblHeader` + `cantSplit`):
+```
+✗ Վերլուծության արդյունքում պարզվել է, որ համակարգում առկա են լուրջ խոցելիություններ։
+✓ Վերլուծությունը ցույց տվեց, որ համակարգում լուրջ խոցելիություններ կան։
+```
+
+### 1.2. Modifiers
+
+- In simple noun phrases the modifier normally precedes: *հնացած ծրագրային հարթակ*, *վնասաբեր ֆայլեր*.
+- Postposed modifiers are fully natural in inverted order and with long or multiple modifiers: *որոշում, որն ընդունվել է դեկտեմբերին*. Do not mechanically move them in front.
+
+### 1.3. Sentence balance
+
+- One idea per sentence. A 40-word Armenian sentence with three subordinate clauses is almost always a translated German sentence wearing a disguise.
+- Split long thoughts into 2–3 clean statements rather than nesting them.
+
+---
+
+## 2. Core: Lexis and calques (բառապաշար և կալկաներ)
+
+| ❌ Calque / filler | ✔️ Natural | Why |
+| :--- | :--- | :--- |
+| **տվյալները հանդիսանում են կարևոր** | **տվյալները կարևոր են** | Russian «является» copied mechanically. «Հանդիսանալ» has a legitimate narrow use in formal constructions; it is not a copula. |
+| **տեղի է ունեցել իրականում** | **իրականում** / **փաստացի** | Word-for-word from "actually happened". |
+| **մեր կողմից առաջարկվում է իրականացնել** | **առաջարկում ենք** / **նպատակահարմար է** | Personal agent + passive piled on top of each other. |
+| **այս շրջանակներում** | **այս համատեքստում** / **այս առումով** | Russian «в этих рамках». «Շրջանակ» means frame, scope or a software framework — not "context". |
+| **տվյալ պահին** | **այժմ** / **ներկայումս** | Filler. |
+| **ինֆորմացիա** | **տեղեկատվություն** / **տեղեկություն** | Borrowed through Russian; the native term is established in law and in style guides. |
+| **օգտագործողի բարեկամական ինտերֆեյս** | **օգտագործողի համար հարմար ինտերֆեյս** | "User-friendly" is not a compound in Armenian. |
+| **բազա** (տվյալների) | **շտեմարան** | «Տվյալների բազա» is a Russian calque; «տվյալների շտեմարան» is the established term. |
+| **իրականացնել** (շղթայով) | **անել, կատարել, ներդնել, անցկացնել** — ըստ իմաստի | One verb for every action flattens the text. |
+| **համապատասխան** (որպես լցոն) | concretise it: **որը, ինչը, նշված** | "Соответствующий" as a placeholder hides the referent. |
+
+**Rule of thumb:** if a sentence can be translated back into Russian word-for-word and still sound natural, it is probably a calque.
+
+---
+
+## 3. Core: Orthography and punctuation (ուղղագրություն և կետադրություն)
+
+- **Վերջակետ։** Armenian sentences end with `։`, not with the Latin `.`.
+- **Բութ `՝`** marks an appositive or an explanatory break: *Երևան՝ Հայաստանի մայրաքաղաք*. It is not a comma and not a colon.
+- **Comma before subordinators.** `որ`, `թե`, `եթե`, `քանի որ`, `որպեսզի`, `ինչպես` take a preceding comma.
+- **No comma before `և`** when it closes an enumeration: *կարմիր, կապույտ և կանաչ*. A comma appears only when `և` joins full clauses.
+- **Quotation marks** are «», nested ones „ “.
+- **Lowercase** for days, months, seasons, languages and nationalities: *երկուշաբթի, հունվար, գարուն, հայերեն, ֆրանսիացի*.
+- **Numbers.** Thousands separated by a non-breaking space (`15 473`), decimals with a comma (`3,5`).
+- **`և`** is one character, not `եւ`.
+
+---
+
+## 4. Core: Terminology (տերմինաբանություն)
+
+Terminology is register-independent: a journalist and an auditor must use the same legal term.
+
+| Armenian | English | Basis |
+| :--- | :--- | :--- |
+| **կիբեռանվտանգություն** | cybersecurity | ՀՀ օրենք ՀՕ-442-Ն, հոդվ. 3 |
+| **կիբեռմիջադեպ** | cyber incident | ՀՀ օրենք ՀՕ-442-Ն, հոդվ. 3 |
+| **կիբեռհարձակում** | cyberattack | ՀՀ օրենք ՀՕ-442-Ն, հոդվ. 3 |
+| **չարտոնված մուտք / միջամտություն** | unauthorized access | ՀՀ օրենսդրություն |
+| **խոցելիություն** | vulnerability | ՀՀ օրենք ՀՕ-442-Ն, հոդվ. 3 |
+| **վերբեռնել / ներբեռնել** | upload / download | Լեզվի կոմիտե, բառարաններ |
+| **ծրագրային հարթակ** | software platform | technical usage |
+| **ծրագրային շրջանակ** | software framework | technical usage |
+| **ապափաթեթավորել** | extract / unpack an archive | working proposal, AI-proposed |
+
+**`կիբեռհարձակում` ≠ `կիբեռմիջադեպ`.** An attack is a deliberate action aimed at disrupting a system or gaining unauthorized access. An incident is any action or interference that actually threatens or degrades security. Every attack may cause an incident; not every incident is an attack. Do not use them as synonyms, in any register.
+
+**Software names are not translated.** `Next.js`, `Nuxt`, `PHP`, `index.php`, `.htaccess`, `get_magic_quotes_gpc()` keep their Latin spelling in every register.
+
+**State bodies use their official names:** *Տեղեկատվական համակարգերի կարգավորման հանձնաժողով*, *AM-CERT*, *ՀԾԿՀ*.
+
+---
+
+## 5. Core: Self-check before returning text
+
+Run these six questions against your own output. Fix, do not explain.
+
+1. **Register.** Which profile did I load, and does every paragraph belong to it? Any sentence that would fit better in another register is a defect.
+2. **Calque.** Translate the text back mentally into Russian. Does it sound like a Russian sentence? Rewrite.
+3. **Word order.** Is the verb at the end of every sentence? Diversify.
+4. **Terms.** Are `կիբեռ-` terms, official names and software names exactly right?
+5. **Length.** Any sentence over ~35 words? Split it.
+6. **Facts.** Did the register shift introduce a claim the source does not support (possibility stated as fact, unknown geography stated as known)?
+
+---
+
+## Style profiles
+
+| File | Governs | Status |
+| :--- | :--- | :--- |
+| [`styles/official.md`](styles/official.md) | պաշտոնական-իրավական, փաստաթղթաշրջանառություն, ձևավորում | normative + editorial |
+| [`styles/business.md`](styles/business.md) | գործարար նամակ, առաջարկ, ներքին հաղորդակցություն | editorial |
+| [`styles/technical.md`](styles/technical.md) | փաստաթղթավորում, հրահանգներ, ինտերֆեյսի տեքստ | editorial |
+| [`styles/academic.md`](styles/academic.md) | գիտական շարադրանք, հոդված, վերացական | editorial |
+| [`styles/conversational.md`](styles/conversational.md) | չաթ, անձնական նամակ, սոցցանցեր | AI-proposed (no normative source) |
+
+The status labels follow the taxonomy in [`REVIEW.md`](../../REVIEW.md). A profile without a normative or research basis says so at the top of the file — treat it as a working hypothesis, not as a norm.
+
+---
+
+## What this skill is not
+
+- It is not a grammar textbook. It assumes the model already knows Armenian morphology.
+- It is not a style encyclopaedia. Five registers, deliberately. Literary and journalistic Armenian are out of scope until someone supplies real samples.
+- It does not replace a native editor for anything that will be published, signed or filed.
