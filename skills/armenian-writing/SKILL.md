@@ -47,6 +47,8 @@ Defaults when nothing else is known:
 
 Register is about *how* something is said, never *what* is true. Facts, numbers, legal citations, official names and the terminology in §4 stay correct in every register. "Making it conversational" never licenses an inaccurate term or an unsupported claim.
 
+**Quoted material keeps its own register.** A report may quote a chat message verbatim: the quote stays conversational, the framing around it stays official. Mark it as a quote and do not "normalise" it into the surrounding register.
+
 ---
 
 ## 1. Core: Syntax (շարահյուսություն)
