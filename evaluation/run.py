@@ -276,6 +276,7 @@ def main() -> int:
                 text = r["conditions"][cond]["text"]
                 r["conditions"][cond]["lang"] = language_stats(text)
                 r["conditions"][cond]["forbidden"] = forbidden_hits(case, text)
+                r["conditions"][cond]["lint"] = lint(text)
         (out / "report.md").write_text(
             build_report(data["manifest"], data["results"]), encoding="utf-8"
         )

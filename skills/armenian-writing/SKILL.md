@@ -97,7 +97,7 @@ The reader wants the text, not a report about the text. This section exists beca
 | **տվյալ պահին** | **այժմ** / **ներկայումս** | Filler. |
 | **ինֆորմացիա** | **տեղեկատվություն** / **տեղեկություն** | Borrowed through Russian; the native term is established in law and in style guides. |
 | **օգտագործողի բարեկամական ինտերֆեյս** | **օգտագործողի համար հարմար ինտերֆեյս** | "User-friendly" is not a compound in Armenian. |
-| **բազա** (տվյալների) | **շտեմարան** | «Տվյալների բազա» is a Russian calque; «տվյալների շտեմարան» is the established term. |
+| **տվյալների բազա** | **տվյալների շտեմարան** | Russian calque, but `բազա` is entrenched in technical speech. Prefer `շտեմարան` in normative and academic text; do not rewrite a direct quote or a code identifier. |
 | **իրականացնել** (շղթայով) | **անել, կատարել, ներդնել, անցկացնել** — ըստ իմաստի | One verb for every action flattens the text. |
 | **համապատասխան** (որպես լցոն) | concretise it: **որը, ինչը, նշված** | "Соответствующий" as a placeholder hides the referent. |
 
