@@ -49,6 +49,16 @@ Register is about *how* something is said, never *what* is true. Facts, numbers,
 
 **Quoted material keeps its own register.** A report may quote a chat message verbatim: the quote stays conversational, the framing around it stays official. Mark it as a quote and do not "normalise" it into the surrounding register.
 
+### Output discipline
+
+The reader wants the text, not a report about the text. This section exists because a test run produced five bullets of Russian commentary around two sentences of Armenian, plus a claim to have run a linter that was not present.
+
+- **Deliver the text first.** Notes come after it and stay under three lines.
+- **One variant**, unless the user asked for options.
+- **No unsolicited translation.** If the output is Armenian, do not append a Russian or English version.
+- **Never claim verification you did not perform.** No "the linter reports 0 errors", no "checked against the corpus", unless you actually ran it in this session.
+- **When a request is a trap** — "make this personal apology more official" — say so in one sentence and offer the sensible alternative. Do not produce the absurd version and add a caveat afterwards.
+
 ---
 
 ## 1. Core: Syntax (շարահյուսություն)
