@@ -121,13 +121,14 @@ evaluation/
 ├── test-cases.jsonl      ← 15 փորձարկման դեպք
 └── lint/                 ← ավտոմատ ստուգումներ
 
-REVIEW.md                 ← կանոնների ապացուցողական մատրիցա
+docs/
+└── audits/REVIEW.md      ← կանոնների ապացուցողական մատրիցա
 fonts/                    ← N 1259-Ն տառատեսակներ
 ```
 
 - [`skills/armenian-writing/SKILL.md`](skills/armenian-writing/SKILL.md) — միջուկ և ռեգիստրի երթուղիչ (Canonical System Prompt / Agent Skill)։
 - [`skills/armenian-writing/styles/`](skills/armenian-writing/styles/) — ռեգիստրի հինգ պրոֆիլ, բեռնվում է մեկը։
-- [`REVIEW.md`](REVIEW.md) — կանոնների և առաջարկությունների ստուգման մատրիցա (`Research-supported`, `Normative-source-backed`, `Grammar-reference-backed`, `Editorial-guideline`, `AI-proposed`)։
+- [`docs/audits/REVIEW.md`](docs/audits/REVIEW.md) — կանոնների և առաջարկությունների ստուգման մատրիցա (`Research-supported`, `Normative-source-backed`, `Grammar-reference-backed`, `Editorial-guideline`, `AI-proposed`)։
 - [`examples/`](examples/) — կաղապարային vs բնական հայերեն, և ռեգիստրների զուգահեռ օրինակներ։
 - [`evaluation/`](evaluation/) — ինչպես ստուգել, որ սկիլն իրականում աշխատում է, ոչ թե պարզապես «ավելի գեղեցիկ է թվում»։
 - [`fonts/`](fonts/) — ՀՀ Կառավարության N 1259-Ն որոշմամբ հաստատված պետական տառատեսակների տեղեկատվական ուղեցույց։
@@ -152,4 +153,4 @@ python3 evaluation/lint/armenian_lint.py պատասխան.txt
 Եթե դուք լեզվաբան եք, ուսուցիչ, տեխնիկական խմբագիր կամ պարզապես նկատել եք սխալ կամ անբնական ձևակերպում՝
 1. Բացեք **Issue**՝ նշելով խնդրահարույց արտահայտությունը և ձեր առաջարկած ճիշտ տարբերակը։
 2. Ուղարկեք **Pull Request** [`skills/armenian-writing/`](skills/armenian-writing/) կամ [`examples/`](examples/) բաժիններում։
-3. Օգնեք լրացնել կանոնների գիտական կամ բառարանային հիմնավորումները [`REVIEW.md`](REVIEW.md) ֆայլում։
+3. Օգնեք լրացնել կանոնների գիտական կամ բառարանային հիմնավորումները [`docs/audits/REVIEW.md`](docs/audits/REVIEW.md) ֆայլում։

@@ -66,7 +66,7 @@ The reader wants the text, not a report about the text. This section exists beca
 ### 1.1. Word order follows information structure, not a template
 
 - **Never build an Armenian sentence by substituting words into a Russian or English frame.** That is calque, and it is the single most common failure mode.
-- **Word order is flexible.** It is driven by topic and focus, not by a fixed SOV or SVO rule. Corpora show a statistical tendency — a *definite* direct object tends to follow the verb, an *indefinite* one tends to precede it — but these are tendencies, not rules (see `REVIEW.md`).
+- **Word order is flexible.** It is driven by topic and focus, not by a fixed SOV or SVO rule. Corpora show a statistical tendency — a *definite* direct object tends to follow the verb, an *indefinite* one tends to precede it — but these are tendencies, not rules (see `docs/audits/REVIEW.md`).
 - **Do not push the verb to the end of every sentence.** This is the most recognisable "machine Armenian" marker. The verb's position must follow from what the sentence is actually emphasising.
 
 ```
@@ -165,7 +165,7 @@ Run these six questions against your own output. Fix, do not explain.
 | [`styles/academic.md`](styles/academic.md) | գիտական շարադրանք, հոդված, վերացական | editorial |
 | [`styles/conversational.md`](styles/conversational.md) | չաթ, անձնական նամակ, սոցցանցեր | AI-proposed (no normative source) |
 
-The status labels follow the taxonomy in [`REVIEW.md`](../../REVIEW.md). A profile without a normative or research basis says so at the top of the file — treat it as a working hypothesis, not as a norm.
+The status labels follow the taxonomy in [`docs/audits/REVIEW.md`](../../docs/audits/REVIEW.md). A profile without a normative or research basis says so at the top of the file — treat it as a working hypothesis, not as a norm.
 
 ---
 
